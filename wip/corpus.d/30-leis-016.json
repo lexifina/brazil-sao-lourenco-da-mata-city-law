@@ -1,0 +1,720 @@
+{
+ "country": {
+  "code": "BR-PE-SAO-LOURENCO-DA-MATA",
+  "name": "São Lourenço da Mata",
+  "slug": "brazil-sao-lourenco-da-mata-city",
+  "lang": "pt",
+  "tz": "America/Recife",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de São Lourenço da Mata (SAPL)",
+   "email": "sapl@saolourencodamata.pe.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de São Lourenço da Mata, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.saolourencodamata.pe.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de São Lourenço da Mata, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.saolourencodamata.pe.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-06",
+   "licence": "Texts: Câmara Municipal de São Lourenço da Mata, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.saolourencodamata.pe.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "11 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2015-02454": {
+   "label": "Lei nº 2.454, de 26 de fevereiro de 2015",
+   "title": "Estabelece o Piso Salarial Profissional do Magistério Público Municipal da Educação Básica e dá outras providências correlatas.",
+   "kind": "law",
+   "enacted": "2015-02-26",
+   "published": null,
+   "url": "https://sapl.saolourencodamata.pe.leg.br/norma/1137",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2015-02452": {
+   "label": "Lei nº 2.452, de 19 de fevereiro de 2015",
+   "title": "Dispõe sobre as sanções aplicáveis aos atos ofensivos à limpeza urbana e dá outras providenciais.",
+   "kind": "law",
+   "enacted": "2015-02-19",
+   "published": null,
+   "url": "https://sapl.saolourencodamata.pe.leg.br/norma/1136",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-02446": {
+   "label": "Lei nº 2.446, de 23 de dezembro de 2014",
+   "title": "Dispõe sobre a Revisão do Plano Plurianual para o exercício de 2015 e dá outras providências.",
+   "kind": "law",
+   "enacted": "2014-12-23",
+   "published": null,
+   "url": "https://sapl.saolourencodamata.pe.leg.br/norma/1134",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-02441": {
+   "label": "Lei nº 2.441, de 16 de setembro de 2014",
+   "title": "Nomeia a Praça situada na Rua Pedras Preciosas de PRAÇA ARIANO SUASSUNA, no Bairro da Rosina Labanca e dá outras providências.",
+   "kind": "law",
+   "enacted": "2014-09-16",
+   "published": null,
+   "url": "https://sapl.saolourencodamata.pe.leg.br/norma/1133",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-02440": {
+   "label": "Lei nº 2.440, de 5 de setembro de 2014",
+   "title": "Dispõe sobre denominação de Rua em nosso Município e dá outras providências.",
+   "kind": "law",
+   "enacted": "2014-09-05",
+   "published": null,
+   "url": "https://sapl.saolourencodamata.pe.leg.br/norma/1132",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-02439": {
+   "label": "Lei nº 2.439, de 27 de agosto de 2014",
+   "title": "Autoriza o Poder Executivo Municipal a receber por doação a área que nele especifica e dá outras providências.",
+   "kind": "law",
+   "enacted": "2014-08-27",
+   "published": null,
+   "url": "https://sapl.saolourencodamata.pe.leg.br/norma/1131",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-02438": {
+   "label": "Lei nº 2.438, de 18 de junho de 2014",
+   "title": "Nomeia a Escola Municipal situada na Rua 07 no Parque Capibaribe, de ESCOLA MARIA JOSÉ ALVES DE SOUZA e dá outras providências.",
+   "kind": "law",
+   "enacted": "2014-06-18",
+   "published": null,
+   "url": "https://sapl.saolourencodamata.pe.leg.br/norma/1130",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2014-02430": {
+   "label": "Lei nº 2.430, de 28 de fevereiro de 2014",
+   "title": "Autoriza o Poder Executivo a firmar convênio com o Instituto de Medicina Integral Professor Fernando Figueira - IMIP e dá outras providências.",
+   "kind": "law",
+   "enacted": "2014-02-28",
+   "published": null,
+   "url": "https://sapl.saolourencodamata.pe.leg.br/norma/1129",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2013-02428": {
+   "label": "Lei nº 2.428, de 20 de dezembro de 2013",
+   "title": "Institui a Construção de uma Praça denominada Monumento à Bíblia e dá outras providências.",
+   "kind": "law",
+   "enacted": "2013-12-20",
+   "published": null,
+   "url": "https://sapl.saolourencodamata.pe.leg.br/norma/1312",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2013-02426": {
+   "label": "Lei nº 2.426, de 16 de dezembro de 2013",
+   "title": "Dispõe sobre o Plano Plurianual para o quadriênio 2014 a 2017 e dá outras providências.",
+   "kind": "law",
+   "enacted": "2013-12-16",
+   "published": null,
+   "url": "https://sapl.saolourencodamata.pe.leg.br/norma/1310",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2013-02425": {
+   "label": "Lei nº 2.425, de 16 de dezembro de 2013",
+   "title": "Autoriza o Poder Executivo a subvencionar o ASSOCIAÇÃO PROJETO SENSAÇÃO CRAQUE NA BOLA NA ESCOLA e dá outras providências.",
+   "kind": "law",
+   "enacted": "2013-12-16",
+   "published": null,
+   "url": "https://sapl.saolourencodamata.pe.leg.br/norma/1126",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2015-02454",
+   "short": "Lei 2454/2015",
+   "title": "Lei nº 2.454, de 26 de fevereiro de 2015",
+   "url": "https://sapl.saolourencodamata.pe.leg.br/norma/1137",
+   "first_law": "lei-2015-02454",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2015-02-26",
+     "source_url": "https://sapl.saolourencodamata.pe.leg.br/media/sapl/public/normajuridica/2015/1137/lei_2454-2015.pdf",
+     "sha256": "a094cba18a1425b7cc71b1be07352cae87cddeff57865256d4cee650ad58708d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2454/2015 - ESTABELECE O PISO SALARIAL PROFISSIONAL DO MAGISTÉRIO PÚBLICO MUNICIPAL DA EDUCAÇÃO BÁSICA E DÁ OUTRAS PROVIDÊNCIAS CORRELATAS.\nLEI Nº 2.454/2015.\nEstabelece o Piso Salarial Profissional do Magistério Público Municipal da Educação Básica e dá outras providências correlatas.\nO Prefeito do Município de São Lourenço da Mata, no uso das suas atribuições legais, faz saber que a Câmara de Vereadores do Município aprovou e ele sanciona a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1°. Os Professores efetivos da Educação Básica da rede de ensino pública municipal, submetidos ao Regime Jurídico das Leis Municipais nºs 1.928, de 21 de maio de 1.998 e 1.934, de 01 de dezembro de 1.998, terão sua remuneração fixada, incluídas as gratificações e vantagens pessoais, de acordo com os valores constantes do Anexo I desta Lei, em conformidade com as faixas e os níveis nele definidos.\nParágrafo único. É garantida a irredutibilidade remuneratória daqueles que atualmente já superam os valores definidos nesta Lei e desde que decorrente de vantagens pessoais devidamente incorporadas.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. As despesas decorrentes da execução desta Lei correrão à conta dos recursos orçamentários consignados no orçamento do Poder Executivo Municipal.\nParágrafo único. Fica o Poder Executivo autorizado, se necessário, a abrir crédito suplementar para o cumprimento desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. A implementação do disposto nesta Lei observará o art. 169 da Constituição Federal e as normas pertinentes da Lei Complementar nº 101, de 04 de maio de 2000.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º. Esta Lei entra em vigor na data de sua publicação.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6",
+       "kind": "article",
+       "text": "Art. 6. Revogam-se as disposições em contrário.\nSão Lourenço da Mata/PE, 26 de Fevereiro de 2015.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.454, de 26 de fevereiro de 2015; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2015-02452",
+   "short": "Lei 2452/2015",
+   "title": "Lei nº 2.452, de 19 de fevereiro de 2015",
+   "url": "https://sapl.saolourencodamata.pe.leg.br/norma/1136",
+   "first_law": "lei-2015-02452",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2015-02-19",
+     "source_url": "https://sapl.saolourencodamata.pe.leg.br/media/sapl/public/normajuridica/2015/1136/lei_2452-2015.pdf",
+     "sha256": "9f4df1c1b3ea7eb07273108dcc47ccacbd824c97213ae1ede949ee84a11ba450",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.452/2015. DISPÕE SOBRE AS SANÇÕES APLICÁVEIS AOS ATOS OFENSIVOS À LIMPEZA URBANA E DÁ OUTRAS PROVIDENCIAIS.\nLEI Nº 2.452/2015.\nDISPÕE SOBRE AS SANÇÕES APLICÁVEIS AOS ATOS OFENSIVOS À LIMPEZA URBANA E DÁ OUTRAS PROVIDENCIAIS.\nO Prefeito do Município de São Lourenço da Mata, no uso das suas atribuições legais, faz saber que a Câmara de Vereadores do Município aprovou e ele sanciona a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Constitui infração o depósito de lixo proveniente de construção, demolição, terraplanagem, desaterro, podação, jardinagem e/ou congêneres em vias, passeios, canteiros, jardins, áreas e logradouros públicos.\n§ 1º Os veículos que transportarem os resíduos de que trata o \"caput\" deste artigo e os depositarem em vias, passeios, canteiros, jardins, áreas e logradouros públicos serão multados, apreendidos, removidos para depósitos da Prefeitura de São Lourenço da Mata e liberados somente após o pagamento das despesas de remoção e multas devidas.\n§ 2º A competência para fiscalização das disposições desta Lei, bem como para a imposição das sanções dela decorrentes, caberá, concorrentemente, ao Departamento Municipal de Tributação, à Secretaria Municipal de Infraestrutura e Meio Ambiente e à Guarda Municipal.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Toda construção, demolição, reforma ou similar, licenciada a partir da publicação desta Lei, seja qual for a sua destinação, deverá ser dotada de contenedores, caçambas metálicas ou outros recipientes apropriados, como receptáculos de lixos e demais resíduos, seguindo modelo, localização e especificações a serem indicados pela Secretaria Municipal de Infraestrutura e Meio Ambiente, sob pena das sanções estabelecidas nesta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O volume de lixo que exceder a capacidade dos contenedores estabelecidos no artigo 2º, somente poderá ser depositado nos locais previamente determinados pela Secretaria Municipal de Infraestrutura e Meio Ambiente.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º As edificações de destinação não residencial e os prédios residenciais construídos a partir da vigência desta Lei, deverão ser dotados de abrigo para recipientes de lixo, consoante postura, modelo, localização e especificações definidas pela Secretaria Municipal de Infraestrutura e Meio Ambiente.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º É proibida, nas vias e logradouros públicos, publicidade ou propaganda, de qualquer natureza, mediante a distribuição de panfletos, folhetos, comunicados de materiais impressos diversos, distribuídos manualmente, atirados de veículos, edifícios ou qualquer outro meio, sempre que resultar em lixo a ser coletado.\n§ 1º Os infratores terão o material sumariamente apreendido, sem prejuízo da multa prevista nesta Lei.\n§ 2º O disposto neste artigo não se aplica a distribuição de propaganda de caráter educativo ou institucional, ou matérias de interesse público previamente submetida a aprovação da Secretaria Municipal de Infraestrutura e Meio Ambiente.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Os responsáveis por imóveis não edificados deverão mantê-los limpos, capinados, desinfetados e drenados na forma e sob as sanções ARTIGO INFRINGIDO MULTA APLICÁVEL ART. 1º Pessoa Física - R$ 150,00 a R$ 300,00 Pessoa Jurídica - R$ 500,00 a R$ 1.000,00 ART. 2º Pessoa Física - R$ 120,00 a R$ 250,00 Pessoa Jurídica - R$ 500,00 a R$ 1.000,00 ART. 3º Pessoa Física - R$ 100,00 a R$ 230,00 Pessoa Jurídica - R$ 300,00 a R$ 600,00 ART. 4º Pessoa Física - R$ 250,00 a R$ 600,00 Pessoa Jurídica - R$ 500,00 a R$ 1.500,00 ART. 5º Pessoa Física - R$ 100,00 a R$ 300,00 Pessoa Jurídica - R$ 300,00 a R$ 800,00 ART. 6º Pessoa Física - R$ 100,00 a R$ 300,00 Pessoa Jurídica - R$ 300,00 a R$ 800,00 ART. 7º Pessoa Física - R$ 100,00 a R$ 300,00 Pessoa Jurídica - R$ 300,00 a R$ 800,00 ART. 8º Pessoa Física - R$ 100,00 a R$ 300,00 Pessoa Jurídica - R$ 300,00 a R$ 800,00 da presente Lei.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º É proibido consertar ou recuperar veículos ou qualquer tipo de equipamento em vias e logradouros públicos.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º O estacionamento de veículos, a marcação ou reserva, por particulares, de locais públicos para estacionamento ou entrada e saída de veículos, com cavaletes ou outros objetos, de forma que perturbem, prejudiquem ou impeçam a execução dos serviços de limpeza pública, quando não prontamente atendida pelo particular a sua remoção, ensejará a apreensão do bem e materiais e pagamento de multa e despesas decorrentes.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º Os infratores das disposições desta Lei ficarão sujeitos à aplicação das multas previstas na tabela anexa, sem prejuízo de outras sanções ora estatuídas ou estabelecidas em legislação própria.\nParágrafo único. Os valores constantes da tabela anexa serão reajustados mediante Decreto do Chefe do Poder Executivo.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10 Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.\nSão Lourenço da Mata/PE, em 19 de fevereiro de 2015.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.452, de 19 de fevereiro de 2015; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-02446",
+   "short": "Lei 2446/2014",
+   "title": "Lei nº 2.446, de 23 de dezembro de 2014",
+   "url": "https://sapl.saolourencodamata.pe.leg.br/norma/1134",
+   "first_law": "lei-2014-02446",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-12-23",
+     "source_url": "https://sapl.saolourencodamata.pe.leg.br/media/sapl/public/normajuridica/2014/1134/lei_2446-2014.pdf",
+     "sha256": "6bd73b93e057f629f6028cac9a775917f9801d5049de2bcfcbd2e34ce3e779b8",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº. 2.446/2014. EMENTA: DISPÕE SOBRE A REVISÃO DO PLANO PLURIANUAL PARA O EXERCÍCIO DE 2015 E DÁ OUTRAS PROVIDÊNCIAS.\nLEI Nº. 2.446/2014.\nEMENTA: Dispõe sobre a Revisão do Plano Plurianual para o exercício de 2015 e dá outras providências.\nO Prefeito do Município de São Lourenço da Mata, Estado de Pernambuco, no uso de suas atribuições legais, faz saber que a Câmara de Vereadores do Município aprovou e ele sanciona a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Esta Lei institui a Revisão do Plano Plurianual do Município para o exercício financeiro de 2015, em cumprimento ao disposto no art. 165, parágrafo 1º, da Constituição Federal.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O Plano Plurianual tem como diretrizes:\nI - As Prioridades, Programas, Ações e Metas para o ano 2015;\nII - Promoção do Desenvolvimento Sustentável e Solidário do Município;\nIII - Realização de Políticas Públicas para a Cidadania;\nIV - Inclusão Social e Afirmação dos Direitos e da Justiça Social;\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Anualmente, as Leis de Diretrizes Orçamentárias e as Leis Orçamentárias terão como referência as diretrizes, programas, objetivos e ações fixadas no Plano Plurianual.\n§ 1º - O Plano Plurianual será executado nos termos da Lei de Diretrizes Orçamentárias e a Lei Orçamentária Anual de cada exercício financeiro.\n§ 2º - A Lei de Diretrizes Orçamentárias de cada exercício financeiro indicará os programas prioritários a serem incluídos no projeto de lei orçamentário.\n§ 3º - Os programas e ações deste Plano Plurianual serão observados nas leis de diretrizes orçamentárias, nas leis orçamentárias anuais e seus créditos adicionais e nas leis que o modifiquem.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Para efeitos desta Lei, entende-se por:\nI - Programa: instrumentos de organização da ação governamental que articula um conjunto de ações visando à concretização do objetivo nele estabelecido;\nII - Ação: instrumento de programação que contribui para atender ao objetivo de um programa, podendo ser orçamentário ou não orçamentário, sendo a orçamentária classificada, conforme a sua natureza.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º - A inclusão, exclusão ou alteração de programas constantes do Plano Plurianual, será proposto pelo Poder Executivo, por meio de projeto de Lei.\nParágrafo único - As alterações no Plano Plurianual deverão ter a mesma formatação e conter todos os elementos presentes nesta Lei.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º - A alteração de programas e ações orçamentárias no Plano Plurianual e na Lei de Diretrizes Orçamentária poderão ocorrer por intermédio da lei orçamentária anual ou de seus créditos adicionais, de decretos ou lei específica, apropriando-se ao respectivo programa as modificações conseqüentes.\n§ 1º - De acordo com o disposto no caput deste artigo, fica o Poder Executivo autorizado a adequar as prioridades, programas e ações orçamentárias para compatibilizá-las com as alterações de valor ou com outras modificações efetivamente na lei orçamentária anual.\n§ 2º - Fica o Poder Executivo autorizado a incluir, excluir ou altera programas, diretrizes, objetivos e ações no Plano Plurianual, desde que estas modificações contribuam para a realização do objetivo do Programa.\n§ 3º - O Poder Executivo poderá atualizar os anexos I, II e III desta Lei em decorrência de alteração, extinção ou criação de Secretarias e Órgãos responsáveis pelos programas e pela execução das respectivas ações.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º - O Poder Executivo encaminhará, em tempo hábil, ao poder Legislativo, projeto de lei propondo as alterações na legislação tributária que se fizerem necessárias ao equilíbrio das contas públicas.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º - Somente poderão ser contratadas operações de crédito para o financiamento de programas e ações integrantes desta Lei.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º - O Poder Executivo enviará à Câmara de Vereadores, até o dia cinco de outubro de cada exercício os Projetos de Lei de revisão anual para 2016 e 2017 do Plano Plurianual.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10 - Esta Lei entra em vigor na data de sua publicação.\nGabinete do Prefeito, em 23 de Dezembro de 2014.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.446, de 23 de dezembro de 2014; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-02441",
+   "short": "Lei 2441/2014",
+   "title": "Lei nº 2.441, de 16 de setembro de 2014",
+   "url": "https://sapl.saolourencodamata.pe.leg.br/norma/1133",
+   "first_law": "lei-2014-02441",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-09-16",
+     "source_url": "https://sapl.saolourencodamata.pe.leg.br/media/sapl/public/normajuridica/2014/1133/lei_2441-2014.pdf",
+     "sha256": "30feed16f4dbad8ff524c4b4abebad749dc56ab700ed09d71dbb8f0c422e69ad",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.441/2014 - NOMEIA A PRAÇA SITUADA NA RUA PEDRAS PRECIOSAS DE PRAÇA ARIANO SUASSUNA, NO BAIRRO DA ROSINA LABANCA E DÁ OUTRAS PROVIDÊNCIAS.\nLEI Nº 2.441/2014.\nEMENTA: Nomeia a Praça situada na Rua Pedras Preciosas de PRAÇA ARIANO SUASSUNA, no Bairro da Rosina Labanca e dá outras providências.\nO Prefeito do Município de São Lourenço da Mata, no uso das suas atribuições legais, faz saber que a Câmara de Vereadores do Município aprovou e ele sanciona a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica denominada de PRAÇA ARIANO SUASSUNA a Praça localizada na Rua Pedras Preciosas, no Bairro Rosina Labanca, neste Município.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - As despesas decorrentes da confecção da Placa, bem como sua aposição, correrão por conta das dotações orçamentárias.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor da data de sua publicação, revogadas as disposições em contrário.\nSão Lourenço da Mata, em 16 de Setembro de 2014.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.441, de 16 de setembro de 2014; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-02440",
+   "short": "Lei 2440/2014",
+   "title": "Lei nº 2.440, de 5 de setembro de 2014",
+   "url": "https://sapl.saolourencodamata.pe.leg.br/norma/1132",
+   "first_law": "lei-2014-02440",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-09-05",
+     "source_url": "https://sapl.saolourencodamata.pe.leg.br/media/sapl/public/normajuridica/2014/1132/lei_2440-2014.pdf",
+     "sha256": "ad428d75212fcca45e24000490bf5a715207e96863a132381c262db706ef99de",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.440/2014 - DISPÕE SOBRE DENOMINAÇÃO DE RUA EM NOSSO MUNICÍPIO E DÁ OUTRAS PROVIDÊNCIAS.\nLEI Nº 2.440/2014.\nEMENTA: Dispõe sobre denominação de Rua em nosso Município e dá outras providências.\nO Prefeito do Município de São Lourenço da Mata, no uso das suas atribuições legais, faz saber que a Câmara de Vereadores do Município aprovou e ele sanciona a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica denominada de Rua Ariano Suassuna, a Rua localizada no Loteamento Nova Tiúma I, entre as Quadras D e E, em Nova Tiúma/ São Lourenço da Mata.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entra em vigor da data de sua publicação, revogadas as disposições em contrário.\nSão Lourenço da Mata, em 05 de Setembro de 2014.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.440, de 5 de setembro de 2014; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-02439",
+   "short": "Lei 2439/2014",
+   "title": "Lei nº 2.439, de 27 de agosto de 2014",
+   "url": "https://sapl.saolourencodamata.pe.leg.br/norma/1131",
+   "first_law": "lei-2014-02439",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-08-27",
+     "source_url": "https://sapl.saolourencodamata.pe.leg.br/media/sapl/public/normajuridica/2014/1131/lei_2439-2014.pdf",
+     "sha256": "98acdecdcea0a7bf067ccd70a04df472e9f326caa8f8508d3b13dfac1b658797",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.439/2014 - AUTORIZA LEI Nº 2.439/2014 Autoriza o Poder Executivo Municipal a receber por doação a área que nele especifica e dá outras providências.\nO Prefeito do Município de São Lourenço da Mata, no uso das suas atribuições legais, faz saber que a Câmara de Vereadores do Município aprovou e ele sanciona a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica o Poder Executivo Municipal autorizado a receber por doação a área descrita no ANEXO I desta Lei, inserido na área de terras denominada PROPRIEDADE RANCHO DA MATA II, de propriedade da PETRIBÚ EMPREENDIMENTOS IMOBILIÁRIOS LTDA, com CNPJ nº 14.813.791/0001-83 com sede na Rodovia Paulo Petribú, PE 53, Km 05, Engenho Petribu, s/nº, CEP 55.840-000, Lagoa de Itaenga/PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O bem imóvel descrito no artigo anterior integrará o patrimônio público do Município de São Lourenço da Mata e será destinado como uma quadra pública poliesportiva.\nParágrafo único - Fica o Poder Executivo autorizado a proceder com o desmembramento da área recebida em doação, inclusive para fins do respectivo registro imobiliário por decorrência desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - A doação de que trata esta Lei é feita sem ônus para a municipalidade, sendo de responsabilidade da empresa doadora todos os custos decorrentes da doação, inclusive no que se refere à lavratura da respectiva escritura pública de transmissão de domínio.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - As despesas decorrentes desta lei correrão por conta de dotação própria consignada no orçamento vigente, suplementada se necessário.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º - Esta lei entrará em vigor na data da sua publicação, revogadas as disposições em contrário.\nSão Lourenço da Mata/PE, 27 de Agosto de 2014.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.439, de 27 de agosto de 2014; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-02438",
+   "short": "Lei 2438/2014",
+   "title": "Lei nº 2.438, de 18 de junho de 2014",
+   "url": "https://sapl.saolourencodamata.pe.leg.br/norma/1130",
+   "first_law": "lei-2014-02438",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-06-18",
+     "source_url": "https://sapl.saolourencodamata.pe.leg.br/media/sapl/public/normajuridica/2014/1130/lei_2438-2014.pdf",
+     "sha256": "b40aacdca0f0ca1d519d1f225d496b94fb715ab006fb583bd1a25deffe1303c9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2438/2014.\nEmenta: Nomeia a Escola Municipal situada na Rua 07 no Parque Capibaribe, de ESCOLA MARIA JOSÉ ALVES DE SOUZA e dá outras providências.\nO Prefeito do Município de São Lourenço da Mata, no uso das suas atribuições legais, faz saber que a Câmara de Vereadores do Município aprovou e ele sanciona a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Nomeia a Escola Municipal situada na Rua 07 no Parque Capibaribe, de ESCOLA MUNICIPAL MARIA JOSÉ ALVES DE SOUZA.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. As despesas decorrentes da confecção da placa, bem como sua aposição, correrão por conta do Poder Executivo Municipal.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. Esta Le entra em vigor na data de sua publicação, revogadas as disposições em contrário.\nSão Lourenço da Mata/PE, 18 de junho de 2014.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.438, de 18 de junho de 2014; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2014-02430",
+   "short": "Lei 2430/2014",
+   "title": "Lei nº 2.430, de 28 de fevereiro de 2014",
+   "url": "https://sapl.saolourencodamata.pe.leg.br/norma/1129",
+   "first_law": "lei-2014-02430",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2014-02-28",
+     "source_url": "https://sapl.saolourencodamata.pe.leg.br/media/sapl/public/normajuridica/2014/1129/lei_2430-2014.pdf",
+     "sha256": "5477e55045c9e99b9659d7b4255cab79ebbc1fbb1c48c246261f0c5d35c63c0e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.430/2014 - GABINETE DO PREFEITO LEI Nº 2.430/2014.\nAutoriza o Poder Executivo a firmar convênio com o Instituto de Medicina Integral Professor Fernando Figueira - IMIP e dá outras providências.\nO Prefeito do Município de São Lourenço da Mata, no uso das suas atribuições legais, faz saber que a Câmara de Vereadores do Município aprovou e ele sanciona a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica o Poder Executivo autorizado a firmar convênio com o Instituto de Medicina Integral Professor Fernando Figueira - IMIP, instituição formadora inscrita no CNPJ/MF sob o nº 10.988.301/0001-29 nos termos da minuta representada pelo ANEXO I desta Lei.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. As despesas decorrentes da execução desta Lei correrão à conta dos recursos orçamentários consignados no orçamento do Poder Executivo Municipal.\nParágrafo único. Fica o Poder Executivo autorizado, se necessário, a abrir crédito suplementar para o cumprimento desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. Esta Lei entra em vigor na data de sua publicação.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º. Revogam-se as disposições em contrário.\nSão Lourenço da Mata, 28 de fevereiro de 2014.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.430, de 28 de fevereiro de 2014; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2013-02428",
+   "short": "Lei 2428/2013",
+   "title": "Lei nº 2.428, de 20 de dezembro de 2013",
+   "url": "https://sapl.saolourencodamata.pe.leg.br/norma/1312",
+   "first_law": "lei-2013-02428",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2013-12-20",
+     "source_url": "https://sapl.saolourencodamata.pe.leg.br/media/sapl/public/normajuridica/2013/1312/lei_2428-2013.pdf",
+     "sha256": "e78a1cbd551269dd68670fef67b87ad80bc6a53d8e2ae9c458ee051b339d135c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.428/2013 - GABINETE DO PREFEITO EMENTA: Institui a Construção de uma Praça denominada Monumento a Bíblia e dá outras providências.\nO Prefeito do Município de São Lourenço da Mata, no uso das suas atribuições legais, faz saber que a Câmara de Vereadores do Município aprovou e ele sanciona a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art.1º",
+       "kind": "article",
+       "text": "Art.1º - Fica instituído a CONSTRUÇÃO DE UMA PRAÇA DENOMINADA MONUMENTO À BÍBLIA para assistir a imensa comunidade evangélica do município de São Lourenço da Mata - PE.:\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - As dotações orçamentárias correrão por parte do Poder Executivo.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entra em vigor da data de sua publicação.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - As despesas decorrentes desta lei correrão por conta de dotação própria.\nSão Lourenço da Mata, 20 de dezembro de 2013.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.428, de 20 de dezembro de 2013; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2013-02426",
+   "short": "Lei 2426/2013",
+   "title": "Lei nº 2.426, de 16 de dezembro de 2013",
+   "url": "https://sapl.saolourencodamata.pe.leg.br/norma/1310",
+   "first_law": "lei-2013-02426",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2013-12-16",
+     "source_url": "https://sapl.saolourencodamata.pe.leg.br/media/sapl/public/normajuridica/2013/1310/lei_2426-2013.pdf",
+     "sha256": "64a6bd8cc792e7d0abd03057db5418b010a0e531c7862375f40073f23cbab3ba",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.426/2013 - GABINETE DO PREFEITO EMENTA: Dispõe sobre o Plano Plurianual para o quadriênio 2014 a 2017 e dá outras providências.\nO PREFEITO DO MUNICIPIO DE SÃO LOURENÇO DA MATA , ESTADO DE PERNAMBUCO, no uso de suas atribuições legais, submete a aprovação da Câmara Municipal de Vereadores o seguinte Projeto de Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Esta Lei institui o Plano Plurianual do Município para o quadriênio de 2014 a 2017, em cumprimento ao disposto no art. 165, parágrafo 1º, da Constituição Federal.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O Plano Plurianual tem como diretrizes:\nI - As Prioridades, Programas, Ações e Metas para os anos 2014 a 2017;\nII - Promoção do Desenvolvimento Sustentável e Solidário do Município;\nIII - Realização de Políticas Públicas para a Cidadania;\nIV - Inclusão Social e Afirmação dos Direitos e da Justiça Social;\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Anualmente, as Leis de Diretrizes Orçamentárias e as Leis Orçamentárias terão como referência as diretrizes, programas, objetivos e ações fixadas no Plano Plurianual.\n§ 1º - O Plano Plurianual será executado nos termos da Lei de Diretrizes Orçamentárias e a Lei Orçamentária Anual de cada exercício financeiro.\n§ 2º - A Lei de Diretrizes Orçamentárias de cada exercício financeiro indicará os programas prioritários a serem incluídos no projeto de lei orçamentário.\n§ 3º - Os programas e ações deste Plano Plurianual serão observados nas leis de diretrizes orçamentárias, nas leis orçamentárias anuais e seus créditos adicionais e nas leis que o modifiquem.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Para efeitos desta Lei, entende-se por:\nI - Programa: instrumentos de organização da ação governamental que articula um conjunto de ações visando à concretização do objetivo nele estabelecido;\nII - Ação: instrumento de programação que contribui para atender ao objetivo de um programa, podendo ser orçamentário ou não orçamentário, sendo a orçamentária classificada, conforme a sua natureza.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º - A inclusão, exclusão ou alteração de programas constantes do Plano Plurianual, será proposto pelo Poder Executivo, por meio de projeto de Lei.\nParágrafo único - As alterações no Plano Plurianual deverão ter a mesma formatação e conter todos os elementos presentes nesta Lei.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º - A alteração de programas e ações orçamentárias no Plano Plurianual e na Lei de Diretrizes Orçamentária poderão ocorrer por intermédio da lei orçamentária anual ou de seus créditos adicionais, de decretos ou lei específica, apropriando-se ao respectivo programa as modificações conseqüentes.\n§ 1º - De acordo com o disposto no caput deste artigo, fica o Poder Executivo autorizado a adequar as prioridades, programas e ações orçamentárias para compatibilizá-las com as alterações de valor ou com outras modificações efetivamente na lei orçamentária anual.\n§ 2º - Fica o Poder Executivo autorizado a incluir, excluir ou altera programas, diretrizes, objetivos e ações no Plano Plurianual, desde que estas modificações contribuam para a realização do objetivo do Programa.\n§ 3º - O Poder Executivo poderá atualizar os anexos I, II e III desta Lei em decorrência de alteração, extinção ou criação de Secretarias e Órgãos responsáveis pelos programas e pela execução das respectivas ações.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º - O Poder Executivo encaminhará, em tempo hábil, ao poder Legislativo, projeto de lei propondo as alterações na legislação tributária que se fizerem necessárias ao equilíbrio das contas públicas.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º - Somente poderão ser contratadas operações de crédito para o financiamento de programas e ações integrantes desta Lei.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º - O Poder Executivo enviará à Câmara de Vereadores, até o dia cinco de outubro de cada exercício os Projetos de Lei de revisão anual para 2015, 2016 e 2017 do Plano Plurianual.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10 - Esta Lei entra em vigor na data de sua publicação.\nSão Lourenço da Mata/PE, 16 de Dezembro de 2013.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.426, de 16 de dezembro de 2013; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2013-02425",
+   "short": "Lei 2425/2013",
+   "title": "Lei nº 2.425, de 16 de dezembro de 2013",
+   "url": "https://sapl.saolourencodamata.pe.leg.br/norma/1126",
+   "first_law": "lei-2013-02425",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2013-12-16",
+     "source_url": "https://sapl.saolourencodamata.pe.leg.br/media/sapl/public/normajuridica/2013/1126/lei_2425-2013.pdf",
+     "sha256": "6a03363c3a3ec93448161531e3dbb710e6c16b9797078c5b834ee643ad1dda95",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.425/2013 - GABINETE DO PREFEITP LEI Nº 2.425/2013.\nAutoriza o Poder Executivo a subvencionar a ASSOCIAÇÃO PROJETO SENSAÇÃO CRAQUE NA BOLA NA ESCOLA e dá outras providências.\nO Prefeito do Município de São Lourenço da Mata, no uso das suas atribuições legais, faz saber que a Câmara de Vereadores do Município aprovou e ele sanciona a seguinte lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica o Poder Executivo Municipal autorizado a subvencionar a ASSOCIAÇÃO PROJETO SENSAÇÃO CRAQUE NA BOLA NA ESCOLA, entidade sem fins, inscrita no CNPJ sob o nº 11.216.055/0001-50, no valor mensal de R$ 500,00 (quinhentos reais), mediante a celebração de Termo de Convênio firmado com o MUNICÍPIO DE SÃO LOURENÇO DA MATA, pelo prazo de 24 (vinte e quatro) meses.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Os recursos da subvenção deverão ser empregados exclusivamente na consecução dos objetivos da entidade beneficiada, cooperando financeiramente na consecução de suas finalidades, principalmente no que se refere à adoção de medidas protetivas e de inserção social de crianças e adolescentes através do esporte amador.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - A entidade prestará trimestralmente contas da aplicação dos recursos perante a Controladoria Geral do Município.\nParágrafo único. A não prestação de contas e/ou a prestação de contas intempestiva, importará na instauração de Tomadas de Contas Especial pela Controladoria Geral do Município, visando a respectiva recomposição ao erário municipal.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - As despesas decorrentes desta Lei correrão por conta de dotações orçamentárias consignadas no orçamento municipal, autorizados os remanejamentos e/ou as suplementações que se fizerem necessárias.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º - Esta Lei entra em vigor na data de sua publicação.\nSão Lourenço da Mata, 16 de dezembro de 2013.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.425, de 16 de dezembro de 2013; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}
