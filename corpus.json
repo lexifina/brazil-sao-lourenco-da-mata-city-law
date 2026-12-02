@@ -1,0 +1,21 @@
+{
+ "corpus": "br/pernambuco/sao-lourenco-da-mata/acts",
+ "path": "brazil/pernambuco/sao-lourenco-da-mata/acts",
+ "acts": 14,
+ "future_branch": "futuro",
+ "publisher": "Câmara Municipal de São Lourenço da Mata (SAPL)",
+ "name": "São Lourenço da Mata",
+ "code": "BR-PE-SAO-LOURENCO-DA-MATA",
+ "language": "pt",
+ "coverage": "14 acts, 22 dated versions from 2008-10-02 to 2024-12-19",
+ "history": "in-force",
+ "history_from": "2008-10-02",
+ "record_to": "2026-11-06",
+ "checked_on": "2026-11-06",
+ "record_note": "Publisher: Câmara Municipal de São Lourenço da Mata (SAPL).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(igo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
